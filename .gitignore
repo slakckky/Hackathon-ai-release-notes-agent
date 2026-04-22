@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Environment
+.env
+
+# Runtime logs (keep the folder via .gitkeep)
+logs/*.jsonl
+
+# Real key-users list must never be committed
+data/key_users.json
+
+# IDE
+.vscode/
+.idea/
